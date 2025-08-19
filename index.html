@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Die drei ???- Kids</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body, html {
+            font-size: 16px;
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            text-align: center;
+        }
+
+        th {
+            text-align: center
+        }
+
+        td:nth-child(4):after {
+            content: "📚";
+        }
+
+        td:nth-child(5):after {
+            content: "💿";
+        }
+        tr>:nth-child(4),
+        tr>:nth-child(5){
+            padding:0.5rem;
+        }
+        td:nth-child(4):after,
+        td:nth-child(5):after {
+            opacity: 0.4;
+            display: inline;
+            font-size: 1.5rem;
+            border: 1px solid rgba(0 0 0 / 0.2);
+            padding: 0.1rem;
+            border-radius: 0.2rem;
+        }
+
+        td:has(img) {
+            width: 7rem;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+        }
+        @media print {
+            @page {
+                size: A4 landscape;
+                margin: 1cm;
+            }
+            body {
+                /* Drei Spalten für die Tabelle */
+                column-count: 3;
+                column-gap: 1rem;
+            }
+            table {
+                width: 100%;
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<table>
+    <thead>
+    <tr>
+        <th></th>
+        <th>Logo</th>
+        <th>Titel</th>
+        <th>Buch</th>
+        <th>Hörspiel</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>1</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_001.jpg"/>
+        </td>
+        <td>Panik im Paradies</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_002.jpg"/>
+        </td>
+        <td>Radio Rocky Beach
+        <td></td>
+        <td></td>
+    </tr>
+    </td>
+    <tr>
+        <td>3</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_003.jpg"/>
+        </td>
+        <td>Invasion der Fliegen</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_004.jpg"/>
+        </td>
+        <td>Chaos vor der Kamera</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_005.jpg"/>
+        </td>
+        <td>Flucht in die Zukunft</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_006.jpg"/>
+        </td>
+        <td>Gefahr im Gruselgarten</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_007.jpg"/>
+        </td>
+        <td>Gruft der Piraten</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>8</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_008.jpg"/>
+        </td>
+        <td>Nacht unter Wölfen</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>9</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_009.jpg"/>
+        </td>
+        <td>SOS über den Wolken</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>10</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_010.jpg"/>
+        </td>
+        <td>Spuk in Rocky Beach</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>11</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_011.jpg"/>
+        </td>
+        <td>Fluch des Goldes</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>12</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_012.jpg"/>
+        </td>
+        <td>Internetpiraten</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>13</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_013.jpg"/>
+        </td>
+        <td>Im Reich der Rätsel</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>14</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_014.jpg"/>
+        </td>
+        <td>Gefahr aus dem All</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>15</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_015.jpg"/>
+        </td>
+        <td>In der Geisterstadt</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>16</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_016.jpg"/>
+        </td>
+        <td>Der magische Brunnen</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>17</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_017.jpg"/>
+        </td>
+        <td>Rettet Atlantis!</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>18</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_018.jpg"/>
+        </td>
+        <td>Mission Maulwurf</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>19</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_019.jpg"/>
+        </td>
+        <td>Spur in die Wildnis</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_020.jpg"/>
+        </td>
+        <td>Die Schmugglerinsel</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>21</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_021.jpg"/>
+        </td>
+        <td>Die Geisterjäger</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>22</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_022.jpg"/>
+        </td>
+        <td>Einarmige Banditen</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>23</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_023.jpg"/>
+        </td>
+        <td>Feuer in Rocky Beach</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>24</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_024.jpg"/>
+        </td>
+        <td>Im Bann des Zauberers</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>25</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_025.jpg"/>
+        </td>
+        <td>In letzter Sekunde</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>26</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_026.jpg"/>
+        </td>
+        <td>Fußball-Alarm</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>27</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_027.jpg"/>
+        </td>
+        <td>Die Schokofalle</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>28</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_028.jpg"/>
+        </td>
+        <td>Diamantenjagd</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>29</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_029.jpg"/>
+        </td>
+        <td>Monsterpilze</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>30</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_030.jpg"/>
+        </td>
+        <td>Im Geisterschiff</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>31</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_031.jpg"/>
+        </td>
+        <td>Rückkehr der Saurier</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>32</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_032.jpg"/>
+        </td>
+        <td>Die Gruselfalle</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>33</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_033.jpg"/>
+        </td>
+        <td>Nacht im Kerker</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>34</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_034.jpg"/>
+        </td>
+        <td>Falsches Gold</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>35</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_035.jpg"/>
+        </td>
+        <td>Im wilden Westen</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>36</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_036.jpg"/>
+        </td>
+        <td>Mission Mars</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>37</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_037.jpg"/>
+        </td>
+        <td>Der Fluch der Indianer</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>38</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_038.jpg"/>
+        </td>
+        <td>Stunde der Wahrheit</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>39</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_039.jpg"/>
+        </td>
+        <td>Der verrückte Erfinder</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>40</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_040.jpg"/>
+        </td>
+        <td>Brennendes Eis</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>41</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_041.jpg"/>
+        </td>
+        <td>Insel der Haie</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>42</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_042.jpg"/>
+        </td>
+        <td>Fußballgötter</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>43</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_043.jpg"/>
+        </td>
+        <td>Duell der Ritter</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>44</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_044.jpg"/>
+        </td>
+        <td>Monster in Rocky Beach</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>45</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_045.jpg"/>
+        </td>
+        <td>Ein Fall für Superhelden</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>46</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_046.jpg"/>
+        </td>
+        <td>Jagd auf das Dino-Ei</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>47</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_047.jpg"/>
+        </td>
+        <td>Falsche Fußballfreunde</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>48</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_048.jpg"/>
+        </td>
+        <td>Tanz der Skelette</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>49</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_049.jpg"/>
+        </td>
+        <td>Der singende Geist</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>50</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_050.jpg"/>
+        </td>
+        <td>Schatz der Piraten</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>51</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_051.jpg"/>
+        </td>
+        <td>Tatort Kletterpark</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>52</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_052.jpg"/>
+        </td>
+        <td>Mächtige Magier</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>53</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_053.jpg"/>
+        </td>
+        <td>Geheimnis der Tiere</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>54</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_054.jpg"/>
+        </td>
+        <td>Zombie-Alarm</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>55</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_055.jpg"/>
+        </td>
+        <td>Der schwarze Joker</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>56</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_056.jpg"/>
+        </td>
+        <td>Das Rätsel der Könige</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>57</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_057_vorlaeufig.jpg"/>
+        </td>
+        <td>Der Weihnachtsdieb</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>58</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_058.jpg"/>
+        </td>
+        <td>Spur des Drachen</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>59</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_059.jpg"/>
+        </td>
+        <td>Fußballhelden</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>60</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_060.jpg"/>
+        </td>
+        <td>Gespensterjagd</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>61</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_061.jpg"/>
+        </td>
+        <td>Alarm im Dino-Park</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>62</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_062.jpg"/>
+        </td>
+        <td>Gefahr im Dschungel</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>63</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_063.jpg"/>
+        </td>
+        <td>Monster-Wolken</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>64</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_064.jpg"/>
+        </td>
+        <td>In der Schatzhöhle</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>65</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/7512563_cover.jpeg"/>
+        </td>
+        <td>Mission Goldhund</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>66</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/7538117_cover.jpg"/>
+        </td>
+        <td>Geheimnis im Meer</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>67</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/7642754_cover.jpg"/>
+        </td>
+        <td>Der goldene Drache</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>68</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/7767352_cover.jpg"/>
+        </td>
+        <td>Chaos im Dunkeln</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>69</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/materna-import/7845832_cover.jpg"/>
+        </td>
+        <td>Die Rätselfalle</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>70</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_070.jpg"/>
+        </td>
+        <td>Aufbruch ins All</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>71</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_071.jpg"/>
+        </td>
+        <td>Tatort Trampolin</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>72</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_072.jpg"/>
+        </td>
+        <td>Die Laser-Falle</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>73</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/risc-import/19075878412-de_cover.jpg"/>
+        </td>
+        <td>Surfstrand in Gefahr</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>74</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_074.jpg"/>
+        </td>
+        <td>Das Schienen-Monster</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>75</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/risc-import/19075987562-de_cover.jpg"/>
+        </td>
+        <td>Der Fußball-Roboter</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>76</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/risc-import/19075987572-de_cover.jpg"/>
+        </td>
+        <td>Blinde Passagiere</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>77</td>
+        <td><img src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktcover/ddfk_cd_077.jpg"/>
+        </td>
+        <td>Die Musikdiebe</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>78</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_078.jpg"/>
+        </td>
+        <td>Schrottplatz in Gefahr</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>79</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_079.jpg"/>
+        </td>
+        <td>Achtung, Abenteuer!</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>80</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_080.jpg"/>
+        </td>
+        <td>Gefährlicher Nebel</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>81</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_081.jpg"/>
+        </td>
+        <td>Turbo-Rennen</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>82</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/raetseln-und-gewinnen/ddfk_cd_082.jpg"/>
+        </td>
+        <td>Die Delfin-Piraten</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>83</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_083.jpg"/>
+        </td>
+        <td>Fußball-Diebe</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>84</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_cd_084.jpg"/>
+        </td>
+        <td>Tatort Skater-Park</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>85</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/01_ddfk_085_cover_digital.jpg"/>
+        </td>
+        <td>Falscher Alarm</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>86</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_086.jpg"/>
+        </td>
+        <td>Riesen in Rocky Beach</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>87</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/01_ddfk_087_digital_cover.jpg"/>
+        </td>
+        <td>Das Geisterspiel</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>88</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk_088_cover.jpg"/>
+        </td>
+        <td>Schatz aus dem All</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>89</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/01_ddfk_089_cover_digital.jpg"/>
+        </td>
+        <td>Im Geistergarten</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>90</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/01_ddfk_090_cover_digital.jpg"/>
+        </td>
+        <td>Flug ins Nichts</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>91</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/01_ddfkids_091_cover.jpg"/>
+        </td>
+        <td>Gefahr im Spiegelkabinett</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>92</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk-92.jpg"/>
+        </td>
+        <td>Spuk im Leuchtturm</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>93</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk-93.jpg"/>
+        </td>
+        <td>Die Geistermühle</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>94</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk-94.jpg"/>
+        </td>
+        <td>Falsche Vampire</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>95</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk-95.jpg"/>
+        </td>
+        <td>Geheime Zeichen</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>96</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk-96.jpg"/>
+        </td>
+        <td>Der Schrottkönig</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>97</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk-97.jpg"/>
+        </td>
+        <td>Die Fragezeichen-Falle</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>98</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk-98.jpg"/>
+        </td>
+        <td>Die Geisterpferde</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>99</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk-99.jpg"/>
+        </td>
+        <td>Die Football-Falle</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>100</td>
+        <td><img
+                src="https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produktwelt/hoerspiele/cover/ddfk-100.jpg"/>
+        </td>
+        <td>100 Stunden</td>
+        <td></td>
+        <td></td>
+    </tr>
+    </tbody>
+</table>
+</body>
